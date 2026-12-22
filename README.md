@@ -6,7 +6,7 @@ A PHP and JavaScript homepage system. It builds a menu and pages from JSON files
 |--------|-------|
 | Type   | site |
 | Client | internal |
-| Status | archived |
+| Status | active |
 | Stack  | PHP, vanilla JavaScript, SCSS |
 
 ## Setup
